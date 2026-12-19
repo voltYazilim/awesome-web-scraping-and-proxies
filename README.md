@@ -51,6 +51,7 @@ A clean, affiliate-free curated list of open-source web scraping frameworks, hea
 ## Residential Proxy Networks
 
 - [HasProxy](https://hasproxy.com) — Residential (`$1/GB`, SOCKS5 UDP + US state/city/ASN), Premium Residential (`$3/GB`, 60M+ pool, up to 7-day sticky), and Unlimited Residential (`5 Mbps–1 Gbps`, SOCKS5 UDP on `:32123`), never-expiring GB, no KYC, card & crypto (+5% bonus).
+- [FlashIP](https://www.flaship.com/?r=market) — 90M+ real exclusive IPs across 195+ countries and regions (99.9% uptime): static residential, static datacenter, dynamic residential and dynamic mobile proxies for scraping, QA and market research.
 
 ## Integration Guides
 
